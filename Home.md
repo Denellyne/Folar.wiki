@@ -4,5 +4,5 @@
 
 ## Index
 
-* [Install]()
+* [Install](https://github.com/Denellyne/Folar/wiki/Install-Guide)
 * [Compiling your first program]()
